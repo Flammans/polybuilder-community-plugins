@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PolyBuilder Community plugin list",
+  "type": "object",
+  "required": ["format", "plugins"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "format": { "const": 1 },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "summary", "kind", "version", "archive", "sha256", "publisher", "licence"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$", "description": "The plugin's id, as in its plugin.json (reverse domain: org.example.matte)." },
+          "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "summary": { "type": "string", "minLength": 1, "maxLength": 200, "description": "One sentence: what it does." },
+          "kind": { "enum": ["pack", "service", "runtime"], "description": "As in its plugin.json." },
+          "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+([-+][0-9A-Za-z.-]+)?$" },
+          "archive": { "type": "string", "pattern": "^https://", "description": "Where the zip is downloaded from." },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "The SHA-256 of that zip, lower case." },
+          "publisher": {
+            "type": "object",
+            "required": ["name"],
+            "additionalProperties": false,
+            "properties": { "name": { "type": "string", "minLength": 1 }, "url": { "type": "string", "pattern": "^https://" } }
+          },
+          "licence": { "type": "string", "minLength": 1, "description": "An SPDX name where one exists (MIT, GPL-3.0-or-later)." },
+          "homepage": { "type": "string", "pattern": "^https://" }
+        }
+      }
+    }
+  }
+}
