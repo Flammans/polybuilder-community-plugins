@@ -14,6 +14,7 @@ import { pathToFileURL } from 'node:url'
 const MAX_ZIP = 200 * 1024 * 1024
 const MAX_IMAGE = 2 * 1024 * 1024
 const IMAGE_TYPES = ['image/png', 'image/jpeg', 'image/webp']
+const OURS = 'Flammans/polybuilder-plugins'
 
 // ---------------------------------------------------------------- the schema's keywords this list uses
 export function validate(value, schema, at = '') {
@@ -120,6 +121,10 @@ export function checkList(list, schema) {
   ids.forEach((id, i) => {
     if (i && ids[i - 1] >= id) out.push(ids[i - 1] === id ? `${id} is listed twice` : `${id} must come before ${ids[i - 1]} (the list is in order of id)`)
   })
+  // PolyBuilder's own plugins are released from Flammans/polybuilder-plugins, and only from there
+  for (const p of list.plugins ?? [])
+    if (String(p.id).startsWith('com.polybuilder.') !== (p.repo === OURS))
+      out.push(`${p.id}: com.polybuilder.* ids belong to ${OURS}, and it releases nothing else`)
   return out
 }
 
