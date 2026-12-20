@@ -1,5 +1,25 @@
 {
   "$schema": "./plugins.schema.json",
   "format": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "com.polybuilder.flux2-klein-4b",
+      "name": "FLUX.2 [klein] 4B",
+      "summary": "A picture from words in four steps, on a graphics card with 8 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.flux2-klein-4b-1.0.0",
+      "asset": "com.polybuilder.flux2-klein-4b-1.0.0.zip",
+      "sha256": "00d7817557b7613ca9660fd9120a48bcaa99b93ac0f07d302a2e6c7e32e73db0",
+      "image": "images/com.polybuilder.flux2-klein-4b.png"
+    }
+  ]
 }
