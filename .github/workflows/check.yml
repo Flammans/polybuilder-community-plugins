@@ -1,0 +1,37 @@
+# Checks the list on every pull request and every push to main (tools/check.mjs).
+#
+# A pull request from a fork runs here with pull_request_target: the workflow and the checker are this repository's own,
+# from main - a pull request cannot change what checks it. Its list is fetched and read as data, never run; the token
+# can only read. A pull request from outside may change plugins.json and nothing else (the checker says so), and the
+# CODEOWNERS file makes every change wait for the maintainer.
+name: check
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: The pull request's list, fetched as data
+        if: github.event_name == 'pull_request_target'
+        run: git fetch --no-tags origin "pull/${PR}/head:pr"
+        env:
+          PR: ${{ github.event.pull_request.number }}
+      - run: node tools/check.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event_name == 'pull_request_target' && github.event.pull_request.base.sha || github.event.before }}
+          HEAD_REF: ${{ github.event_name == 'pull_request_target' && 'pr' || 'HEAD' }}
+          TRUSTED: ${{ github.event_name == 'push' || contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.pull_request.author_association) }}

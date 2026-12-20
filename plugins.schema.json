@@ -6,29 +6,30 @@
   "additionalProperties": false,
   "properties": {
     "$schema": { "type": "string" },
-    "format": { "const": 1 },
+    "format": { "const": 1, "description": "The version of this list's own shape. An application that does not know it reads nothing from the list." },
     "plugins": {
       "type": "array",
+      "maxItems": 2000,
+      "description": "In order of id.",
       "items": {
         "type": "object",
-        "required": ["id", "name", "summary", "kind", "version", "archive", "sha256", "publisher", "licence"],
+        "required": ["id", "name", "summary", "kind", "api", "version", "permissions", "licence", "repo", "tag", "asset", "sha256"],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$", "description": "The plugin's id, as in its plugin.json (reverse domain: org.example.matte)." },
-          "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$", "maxLength": 100, "description": "As in the plugin's plugin.json." },
+          "name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "As people see it in the list." },
           "summary": { "type": "string", "minLength": 1, "maxLength": 200, "description": "One sentence: what it does." },
+          "description": { "type": "string", "maxLength": 1500, "description": "More, in plain text, shown when the plugin is opened in the list." },
           "kind": { "enum": ["pack", "service", "runtime"], "description": "As in its plugin.json." },
-          "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+([-+][0-9A-Za-z.-]+)?$" },
-          "archive": { "type": "string", "pattern": "^https://", "description": "Where the zip is downloaded from." },
-          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "The SHA-256 of that zip, lower case." },
-          "publisher": {
-            "type": "object",
-            "required": ["name"],
-            "additionalProperties": false,
-            "properties": { "name": { "type": "string", "minLength": 1 }, "url": { "type": "string", "pattern": "^https://" } }
-          },
-          "licence": { "type": "string", "minLength": 1, "description": "An SPDX name where one exists (MIT, GPL-3.0-or-later)." },
-          "homepage": { "type": "string", "pattern": "^https://" }
+          "api": { "enum": ["1"], "description": "The plugin API it is written for, as in its plugin.json. The application offers only plugins whose API it speaks; a new API is added here when the application has it." },
+          "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+([-+][0-9A-Za-z.-]+)?$", "description": "As in its plugin.json." },
+          "permissions": { "type": "array", "uniqueItems": true, "maxItems": 40, "items": { "type": "string", "pattern": "^[a-z][a-z0-9.:-]*$", "maxLength": 120 }, "description": "What it asks for, as in its plugin.json - shown before it is installed." },
+          "licence": { "type": "string", "pattern": "^[A-Za-z0-9.+ ()-]+$", "maxLength": 80, "description": "Of the plugin's own files, as an SPDX expression where one exists." },
+          "repo": { "type": "string", "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$", "description": "The GitHub repository it is released from, owner/name." },
+          "tag": { "type": "string", "pattern": "^[A-Za-z0-9._/+-]+$", "maxLength": 100, "description": "The release's tag. The release is downloaded from https://github.com/{repo}/releases/download/{tag}/{asset}." },
+          "asset": { "type": "string", "pattern": "^[A-Za-z0-9._+-]+\\.zip$", "maxLength": 150, "description": "The zip attached to that release: plugin.json at its top, or inside one folder." },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "The SHA-256 GitHub shows for that asset. The application installs no other file under this name." },
+          "image": { "type": "string", "pattern": "^(?!/)(?!.*\\.\\.)[A-Za-z0-9._/-]+\\.(png|jpg|jpeg|webp)$", "maxLength": 200, "description": "A picture for the list: a path in the same repository at the same tag." }
         }
       }
     }
