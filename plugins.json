@@ -20,6 +20,25 @@
       "asset": "com.polybuilder.flux2-klein-4b-1.0.0.zip",
       "sha256": "00d7817557b7613ca9660fd9120a48bcaa99b93ac0f07d302a2e6c7e32e73db0",
       "image": "images/com.polybuilder.flux2-klein-4b.png"
+    },
+    {
+      "id": "com.polybuilder.trellis2",
+      "name": "TRELLIS.2",
+      "summary": "A detailed 3D model from one picture, with PolyBuilder's clean-up: holes filled, the outer surface only, a light mesh.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.trellis2-1.0.0",
+      "asset": "com.polybuilder.trellis2-1.0.0.zip",
+      "sha256": "bf2aafeecccab8542f5ec44272ac8d36beff7f6dfed70681f7aed8bd9b53dce1",
+      "image": "images/com.polybuilder.trellis2.png"
     }
   ]
 }
