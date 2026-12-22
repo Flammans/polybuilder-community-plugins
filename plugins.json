@@ -39,6 +39,25 @@
       "asset": "com.polybuilder.trellis2-1.1.0.zip",
       "sha256": "db7ce02598eff73114550d66e98edf5f9de1b050ce6e65d445ace27ff0d423c7",
       "image": "images/com.polybuilder.trellis2.png"
+    },
+    {
+      "id": "com.polybuilder.z-image-turbo",
+      "name": "Z-Image Turbo",
+      "summary": "A picture from words in eight steps: photographic people, clothes and materials.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.z-image-turbo-1.0.0",
+      "asset": "com.polybuilder.z-image-turbo-1.0.0.zip",
+      "sha256": "481ba3d790a89a07d0b76cf85ca47e3c71088af3246d3851bc68031e923ba2f4",
+      "image": "images/com.polybuilder.z-image-turbo.png"
     }
   ]
 }
