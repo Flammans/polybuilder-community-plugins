@@ -5,26 +5,7 @@
     {
       "id": "com.polybuilder.flux2-klein-4b",
       "name": "FLUX.2 [klein] 4B",
-      "summary": "A picture from words in four steps, on a graphics card with 8 GB.",
-      "kind": "service",
-      "api": "1",
-      "version": "1.0.0",
-      "permissions": [
-        "gpu",
-        "job-files",
-        "download:huggingface.co"
-      ],
-      "licence": "Proprietary",
-      "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.flux2-klein-4b-1.0.0",
-      "asset": "com.polybuilder.flux2-klein-4b-1.0.0.zip",
-      "sha256": "00d7817557b7613ca9660fd9120a48bcaa99b93ac0f07d302a2e6c7e32e73db0",
-      "image": "images/com.polybuilder.flux2-klein-4b.png"
-    },
-    {
-      "id": "com.polybuilder.trellis2",
-      "name": "TRELLIS.2",
-      "summary": "A detailed 3D model from one picture, with PolyBuilder's clean-up - and its colours painted onto a model's own UVs.",
+      "summary": "Draws a picture from words, changes one by words, draws again what is painted over and shows a thing from the front, the side and the back: four steps, on a graphics card with 8 GB.",
       "kind": "service",
       "api": "1",
       "version": "1.1.0",
@@ -35,15 +16,19 @@
       ],
       "licence": "Proprietary",
       "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.trellis2-1.1.0",
-      "asset": "com.polybuilder.trellis2-1.1.0.zip",
-      "sha256": "db7ce02598eff73114550d66e98edf5f9de1b050ce6e65d445ace27ff0d423c7",
-      "image": "images/com.polybuilder.trellis2.png"
+      "tag": "com.polybuilder.flux2-klein-4b-1.1.0",
+      "asset": "com.polybuilder.flux2-klein-4b-1.1.0.zip",
+      "sha256": "1ee0b150a1041700ce9d9634af21c5bf0240e86d41ebc4c223045a6d622147a0",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.flux2-klein-4b.png"
     },
     {
-      "id": "com.polybuilder.z-image-turbo",
-      "name": "Z-Image Turbo",
-      "summary": "A picture from words in eight steps: photographic people, clothes and materials.",
+      "id": "com.polybuilder.kimodo",
+      "name": "Kimodo",
+      "summary": "A person moves as your words say: learnt from 700 hours of motion capture, put on your own character. Built with Meta Llama 3.",
       "kind": "service",
       "api": "1",
       "version": "1.0.0",
@@ -54,9 +39,315 @@
       ],
       "licence": "Proprietary",
       "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.z-image-turbo-1.0.0",
-      "asset": "com.polybuilder.z-image-turbo-1.0.0.zip",
-      "sha256": "481ba3d790a89a07d0b76cf85ca47e3c71088af3246d3851bc68031e923ba2f4",
+      "tag": "com.polybuilder.kimodo-1.0.0",
+      "asset": "com.polybuilder.kimodo-1.0.0.zip",
+      "sha256": "697b891fa035b60f02f495f0e055245974a46093e66b1c5ef92c2893d1bab320",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.kimodo.png"
+    },
+    {
+      "id": "com.polybuilder.klein-hair",
+      "name": "Hair strips",
+      "summary": "Draws strips of hair for hair cards from words: the kind of hair, its colour, how dense. The background is clear. Our own LoRA on FLUX.2 [klein] 4B.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co",
+        "download:files.polybuilder.app"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.klein-hair-1.0.0",
+      "asset": "com.polybuilder.klein-hair-1.0.0.zip",
+      "sha256": "7fcc90dc6450171394c67f27e12d59e695134fc9f16783d43c199ab7267ecc1c",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.klein-hair.png"
+    },
+    {
+      "id": "com.polybuilder.klein-pose",
+      "name": "Character pose",
+      "summary": "Puts a drawn character into the A-pose or the T-pose a rig wants and shows it from the front, the side and the back, the clothes and the proportions kept. Our own LoRA on FLUX.2 [klein] 4B.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co",
+        "download:files.polybuilder.app"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.klein-pose-1.0.0",
+      "asset": "com.polybuilder.klein-pose-1.0.0.zip",
+      "sha256": "1b7fe467ee6e5d4929f1b904157904816d1f561317eab1e4b87110e56abd4f8f",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.klein-pose.png"
+    },
+    {
+      "id": "com.polybuilder.picture-tools",
+      "name": "Picture tools",
+      "summary": "Takes the background off with the model you choose, makes a small picture large and sharp, and finds a part of a picture by its name.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.1.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.picture-tools-1.1.0",
+      "asset": "com.polybuilder.picture-tools-1.1.0.zip",
+      "sha256": "40755ec1338ce3204e32c54d61ac06319757d00306807178fcfa0130b9d9d063",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.picture-tools.png"
+    },
+    {
+      "id": "com.polybuilder.pixal3d",
+      "name": "Pixal3D",
+      "summary": "A 3D model that stays close to its picture - from one picture, from the front and the back, or from four sides.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.pixal3d-1.0.0",
+      "asset": "com.polybuilder.pixal3d-1.0.0.zip",
+      "sha256": "fffac59bfb1a95b0275827a2bd116ffb02ad7a55a2c196f417e2395d891f2c08",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.pixal3d.png"
+    },
+    {
+      "id": "com.polybuilder.refine-detailgen3d",
+      "name": "Refine: DetailGen3D",
+      "summary": "Draws the surface of a model again after its picture, for a small graphics card.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.refine-detailgen3d-1.0.0",
+      "asset": "com.polybuilder.refine-detailgen3d-1.0.0.zip",
+      "sha256": "21f08d7116cefb7bf2e295fc529d5cfea056d78113b27f1f37ebe2507b4482a3",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.refine-detailgen3d.png"
+    },
+    {
+      "id": "com.polybuilder.refine-direct3d-v3",
+      "name": "Refine: Direct3D-V3 1.1",
+      "summary": "Draws the whole surface of a model again after its picture, and after its left, back and right when they are given: the finest of the refiners, and the slowest.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co",
+        "download:raw.githubusercontent.com"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.refine-direct3d-v3-1.0.0",
+      "asset": "com.polybuilder.refine-direct3d-v3-1.0.0.zip",
+      "sha256": "384ad8f6c2f576d6a13cc73eaf258afe0a0c8e95e9590ccbb32f3d09a32425b8",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.refine-direct3d-v3.png"
+    },
+    {
+      "id": "com.polybuilder.refine-hi3d",
+      "name": "Refine: Hi3D 1.0",
+      "summary": "Draws the surface of a model again after its picture, the quickest of the refiners. Powered by Hi3D 1.0 (hi3d.ai).",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.refine-hi3d-1.0.0",
+      "asset": "com.polybuilder.refine-hi3d-1.0.0.zip",
+      "sha256": "8bff45084727538ef95801fbd3b1f95957f5c7cafa3568e06cfcecece1cb125f",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.refine-hi3d.png"
+    },
+    {
+      "id": "com.polybuilder.refine-trellis2",
+      "name": "Refine: TRELLIS.2",
+      "summary": "Adds small details to the shape a model has, after its picture.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.refine-trellis2-1.0.0",
+      "asset": "com.polybuilder.refine-trellis2-1.0.0.zip",
+      "sha256": "4860ee1c505fbade113ed72eca33d65bb1a7dc25ea390fa26e1e8055d4b2249d",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.refine-trellis2.png"
+    },
+    {
+      "id": "com.polybuilder.refine-ultrashape",
+      "name": "Refine: UltraShape 1.0",
+      "summary": "Draws the surface of a model again after its picture, with sharp small parts.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.refine-ultrashape-1.0.0",
+      "asset": "com.polybuilder.refine-ultrashape-1.0.0.zip",
+      "sha256": "6b00d2a9e7222b0d560bfe404c35a062f0e8d351c7bc188299012429c68efbdc",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.refine-ultrashape.png"
+    },
+    {
+      "id": "com.polybuilder.skintokens",
+      "name": "SkinTokens",
+      "summary": "A skeleton and its weights for any model: people, animals, creatures and props.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.skintokens-1.0.0",
+      "asset": "com.polybuilder.skintokens-1.0.0.zip",
+      "sha256": "03b3fe9123d415edc0fb16cddc430b227328bd941c5a8353afdbb97b93265e1b",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.skintokens.png"
+    },
+    {
+      "id": "com.polybuilder.trellis2",
+      "name": "TRELLIS.2",
+      "summary": "A detailed 3D model from one picture, with PolyBuilder's clean-up - and its colours painted onto a model's own UVs.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.2.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.trellis2-1.2.0",
+      "asset": "com.polybuilder.trellis2-1.2.0.zip",
+      "sha256": "1af1c06ac17809cebcaad945fe960f704654bcbba1fff7db477a18021fed33a1",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.trellis2.png"
+    },
+    {
+      "id": "com.polybuilder.vecshape",
+      "name": "VecShape",
+      "summary": "A closed 3D shape from one picture, the start Direct3D-V3 was taught on. A refiner makes the most of it.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.vecshape-1.0.0",
+      "asset": "com.polybuilder.vecshape-1.0.0.zip",
+      "sha256": "7e6ca645f5caf246526d9a6399536da2b9ead4a76275b546dd4ede8a1250780d",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.vecshape.png"
+    },
+    {
+      "id": "com.polybuilder.z-image-turbo",
+      "name": "Z-Image Turbo",
+      "summary": "A picture from words in eight steps: photographic people, clothes and materials.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.1",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.z-image-turbo-1.0.1",
+      "asset": "com.polybuilder.z-image-turbo-1.0.1.zip",
+      "sha256": "7a6cab076b7a644f99a52788f31dd8ad0326c62338e465bfb873f1779b262ef4",
+      "systems": [
+        "windows",
+        "linux"
+      ],
       "image": "images/com.polybuilder.z-image-turbo.png"
     }
   ]
