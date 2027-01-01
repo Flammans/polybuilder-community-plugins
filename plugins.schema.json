@@ -24,6 +24,7 @@
           "api": { "enum": ["1"], "description": "The plugin API it is written for, as in its plugin.json. The application offers only plugins whose API it speaks; a new API is added here when the application has it." },
           "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+([-+][0-9A-Za-z.-]+)?$", "description": "As in its plugin.json." },
           "permissions": { "type": "array", "uniqueItems": true, "maxItems": 40, "items": { "type": "string", "pattern": "^[a-z][a-z0-9.:-]*$", "maxLength": 120 }, "description": "What it asks for, as in its plugin.json - shown before it is installed." },
+          "systems": { "type": "array", "uniqueItems": true, "maxItems": 3, "items": { "enum": ["windows", "macos", "linux"] }, "description": "The systems it runs on, as in its plugin.json. Left out: all of them." },
           "licence": { "type": "string", "pattern": "^[A-Za-z0-9.+ ()-]+$", "maxLength": 80, "description": "Of the plugin's own files, as an SPDX expression where one exists." },
           "repo": { "type": "string", "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$", "description": "The GitHub repository it is released from, owner/name." },
           "tag": { "type": "string", "pattern": "^[A-Za-z0-9._/+-]+$", "maxLength": 100, "description": "The release's tag. The release is downloaded from https://github.com/{repo}/releases/download/{tag}/{asset}." },
