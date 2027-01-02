@@ -3,6 +3,29 @@
   "format": 1,
   "plugins": [
     {
+      "id": "com.polybuilder.prompt-writer",
+      "name": "Prompt writer",
+      "summary": "Recommended for all drawing models. Turns your words, in any language, into the prompt the model needs, with PolyBuilder 1's language model. It runs in Ollama: one download of 6.6 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.1",
+      "permissions": [
+        "gpu",
+        "job-files"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.prompt-writer-1.0.1",
+      "asset": "com.polybuilder.prompt-writer-1.0.1.zip",
+      "sha256": "52c3041cf281ad53b48c8032f01d595a61e92fd4ec507e99292b2f5b6ca2513d",
+      "systems": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.prompt-writer.png"
+    },
+    {
       "id": "com.polybuilder.flux2-klein-4b",
       "name": "FLUX.2 [klein] 4B",
       "summary": "Draws a picture from words, changes one by words, draws again what is painted over and shows a thing from the front, the side and the back: four steps, on a graphics card with 8 GB.",
@@ -141,29 +164,6 @@
         "linux"
       ],
       "image": "images/com.polybuilder.pixal3d.png"
-    },
-    {
-      "id": "com.polybuilder.prompt-writer",
-      "name": "Prompt writer",
-      "summary": "Turns your words, in any language, into a prompt the drawing models understand - by the language model PolyBuilder 1 used. It runs in Ollama and is downloaded once (6.6 GB).",
-      "kind": "service",
-      "api": "1",
-      "version": "1.0.0",
-      "permissions": [
-        "gpu",
-        "job-files"
-      ],
-      "licence": "Proprietary",
-      "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.prompt-writer-1.0.0",
-      "asset": "com.polybuilder.prompt-writer-1.0.0.zip",
-      "sha256": "2c3e5a1847ccd411d463755050da22e9a38cfaff2e83962ecebb53a0857d7b43",
-      "systems": [
-        "windows",
-        "macos",
-        "linux"
-      ],
-      "image": "images/com.polybuilder.prompt-writer.png"
     },
     {
       "id": "com.polybuilder.refine-detailgen3d",
