@@ -117,9 +117,13 @@ const listAt = (ref) => { try { return JSON.parse(git('show', `${ref}:plugins.js
 export function checkList(list, schema) {
   const out = validate(list, schema)
   if (out.length) return out
+  // the one every drawing plugin is better with stands first, the others in order of id
+  const FIRST = ['com.polybuilder.prompt-writer']
   const ids = list.plugins.map((p) => p.id)
   ids.forEach((id, i) => {
-    if (i && ids[i - 1] >= id) out.push(ids[i - 1] === id ? `${id} is listed twice` : `${id} must come before ${ids[i - 1]} (the list is in order of id)`)
+    if (i && ids.indexOf(id) < i) out.push(`${id} is listed twice`)
+    else if (i && FIRST.includes(id)) out.push(`${id} stands first in the list`)
+    else if (i && !FIRST.includes(ids[i - 1]) && ids[i - 1] >= id) out.push(`${id} must come before ${ids[i - 1]} (the list is in order of id)`)
   })
   // PolyBuilder's own plugins are released from Flammans/polybuilder-plugins, and only from there
   for (const p of list.plugins ?? [])
