@@ -400,10 +400,10 @@
     {
       "id": "com.polybuilder.supratex",
       "name": "SUPRA-Tex",
-      "summary": "Paints a model from one picture: takes the light out of it, lays it onto the model from the right side, whichever way the model stands, and paints what the picture does not show. Base colour, roughness and metallic on the model's own UVs.",
+      "summary": "Paints colour, roughness and metal of a model from one picture. Finds by itself which side the picture shows, and paints the rest to match. Not for commercial use. 26 GB to download.",
       "kind": "service",
       "api": "1",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "permissions": [
         "gpu",
         "job-files",
@@ -411,9 +411,9 @@
       ],
       "licence": "MIT",
       "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.supratex-1.0.0",
-      "asset": "com.polybuilder.supratex-1.0.0.zip",
-      "sha256": "edf61ced467a400fb5626cca6d36f5a1d4ba7e917a0c66ae7eb86058fb18e091",
+      "tag": "com.polybuilder.supratex-1.0.1",
+      "asset": "com.polybuilder.supratex-1.0.1.zip",
+      "sha256": "85752f15dd59ac6162414fb1c35a7a3be7533a39c57774e2aaad15ef5bf28e10",
       "systems": [
         "windows",
         "linux"
