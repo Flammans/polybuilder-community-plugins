@@ -49,6 +49,52 @@
       "image": "images/com.polybuilder.flux2-klein-4b.png"
     },
     {
+      "id": "com.polybuilder.hunyuan3d",
+      "name": "Hunyuan3D 2.1",
+      "summary": "A model from one picture: a clean closed shape with smooth surfaces, no texture. The download is 7.8 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.hunyuan3d-1.0.0",
+      "asset": "com.polybuilder.hunyuan3d-1.0.0.zip",
+      "sha256": "d7649ca44a86deeb5c29c057d95d84c0f79c4c83f7471a9a32507d3180e86086",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.hunyuan3d.png"
+    },
+    {
+      "id": "com.polybuilder.hunyuan3d-paint",
+      "name": "Hunyuan3D 2.1 Paint",
+      "summary": "Paints a model from one to four pictures: colour, roughness and metal, on the model's own UVs. The download is 9.3 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.hunyuan3d-paint-1.0.0",
+      "asset": "com.polybuilder.hunyuan3d-paint-1.0.0.zip",
+      "sha256": "d26adec820fe86a4cdb6ffb05a671fac74291fe76732dc1db3b8d79aed177f29",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.hunyuan3d-paint.png"
+    },
+    {
       "id": "com.polybuilder.kimodo",
       "name": "Kimodo",
       "summary": "A person moves as your words say: learnt from 700 hours of motion capture, put on your own character. Built with Meta Llama 3.",
@@ -118,6 +164,53 @@
         "linux"
       ],
       "image": "images/com.polybuilder.klein-pose.png"
+    },
+    {
+      "id": "com.polybuilder.krea-2",
+      "name": "Krea 2",
+      "summary": "Draws a picture from words in eight steps with Krea 2, and draws a painted part of a picture again. The download is 19.5 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.krea-2-1.0.0",
+      "asset": "com.polybuilder.krea-2-1.0.0.zip",
+      "sha256": "95e5dbcd479750b6e4d9ad3d54654042f862fcacad782e822eab3f7634ae9954",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.krea-2.png"
+    },
+    {
+      "id": "com.polybuilder.miku",
+      "name": "MIKU",
+      "summary": "Paints colour, roughness and metal of a model from one picture with FLUX.2 [klein] 9B. Not for commercial use. 14 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co",
+        "download:drive.usercontent.google.com"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.miku-1.0.0",
+      "asset": "com.polybuilder.miku-1.0.0.zip",
+      "sha256": "264e0dd13316db23d15b23e909eac6b0f4904b7954fb18313fc55626b2355581",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.miku.png"
     },
     {
       "id": "com.polybuilder.picture-tools",
@@ -305,6 +398,29 @@
       "image": "images/com.polybuilder.skintokens.png"
     },
     {
+      "id": "com.polybuilder.supratex",
+      "name": "SUPRA-Tex",
+      "summary": "Paints a model from one picture: takes the light out of it, lays it onto the model from the right side, whichever way the model stands, and paints what the picture does not show. Base colour, roughness and metallic on the model's own UVs.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "MIT",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.supratex-1.0.0",
+      "asset": "com.polybuilder.supratex-1.0.0.zip",
+      "sha256": "edf61ced467a400fb5626cca6d36f5a1d4ba7e917a0c66ae7eb86058fb18e091",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.supratex.png"
+    },
+    {
       "id": "com.polybuilder.trellis2",
       "name": "TRELLIS.2",
       "summary": "A detailed 3D model from one picture, with PolyBuilder's clean-up - and its colours painted onto a model's own UVs.",
@@ -326,6 +442,54 @@
         "linux"
       ],
       "image": "images/com.polybuilder.trellis2.png"
+    },
+    {
+      "id": "com.polybuilder.ultratex",
+      "name": "UltraTex",
+      "summary": "Paints the base colour of a model from a picture, in two looks without seams, with FLUX.2 [klein] 9B. Not for commercial use. 10.9 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co",
+        "download:www.modelscope.ai"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.ultratex-1.0.0",
+      "asset": "com.polybuilder.ultratex-1.0.0.zip",
+      "sha256": "7947472df6d00bf72304811488017980e4545e92096f7bcf208454039932d836",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.ultratex.png"
+    },
+    {
+      "id": "com.polybuilder.ultratex-flux1",
+      "name": "UltraTex FLUX.1",
+      "summary": "Paints the base colour of a model from a picture, in two looks without seams, with FLUX.1 [dev]. Not for commercial use. 18.5 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co",
+        "download:www.modelscope.ai"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.ultratex-flux1-1.0.0",
+      "asset": "com.polybuilder.ultratex-flux1-1.0.0.zip",
+      "sha256": "c1a7d6c4acb060ecafd0e4b762c0ac3809a2806a76eb1e07e35391d68724596f",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.ultratex-flux1.png"
     },
     {
       "id": "com.polybuilder.vecshape",
