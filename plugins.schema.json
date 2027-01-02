@@ -2,35 +2,199 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "PolyBuilder Community plugin list",
   "type": "object",
-  "required": ["format", "plugins"],
+  "required": [
+    "format",
+    "plugins"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
-    "format": { "const": 1, "description": "The version of this list's own shape. An application that does not know it reads nothing from the list." },
+    "$schema": {
+      "type": "string"
+    },
+    "format": {
+      "const": 1,
+      "description": "The version of this list's own shape. An application that does not know it reads nothing from the list."
+    },
     "plugins": {
       "type": "array",
       "maxItems": 2000,
       "description": "In order of id.",
       "items": {
         "type": "object",
-        "required": ["id", "name", "summary", "kind", "api", "version", "permissions", "licence", "repo", "tag", "asset", "sha256"],
+        "required": [
+          "id",
+          "name",
+          "summary",
+          "kind",
+          "api",
+          "version",
+          "permissions",
+          "licence",
+          "repo",
+          "tag",
+          "asset",
+          "sha256"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$", "maxLength": 100, "description": "As in the plugin's plugin.json." },
-          "name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "As people see it in the list." },
-          "summary": { "type": "string", "minLength": 1, "maxLength": 200, "description": "One sentence: what it does." },
-          "description": { "type": "string", "maxLength": 1500, "description": "More, in plain text, shown when the plugin is opened in the list." },
-          "kind": { "enum": ["pack", "service", "runtime"], "description": "As in its plugin.json." },
-          "api": { "enum": ["1"], "description": "The plugin API it is written for, as in its plugin.json. The application offers only plugins whose API it speaks; a new API is added here when the application has it." },
-          "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+([-+][0-9A-Za-z.-]+)?$", "description": "As in its plugin.json." },
-          "permissions": { "type": "array", "uniqueItems": true, "maxItems": 40, "items": { "type": "string", "pattern": "^[a-z][a-z0-9.:-]*$", "maxLength": 120 }, "description": "What it asks for, as in its plugin.json - shown before it is installed." },
-          "systems": { "type": "array", "uniqueItems": true, "maxItems": 3, "items": { "enum": ["windows", "macos", "linux"] }, "description": "The systems it runs on, as in its plugin.json. Left out: all of them." },
-          "licence": { "type": "string", "pattern": "^[A-Za-z0-9.+ ()-]+$", "maxLength": 80, "description": "Of the plugin's own files, as an SPDX expression where one exists." },
-          "repo": { "type": "string", "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$", "description": "The GitHub repository it is released from, owner/name." },
-          "tag": { "type": "string", "pattern": "^[A-Za-z0-9._/+-]+$", "maxLength": 100, "description": "The release's tag. The release is downloaded from https://github.com/{repo}/releases/download/{tag}/{asset}." },
-          "asset": { "type": "string", "pattern": "^[A-Za-z0-9._+-]+\\.zip$", "maxLength": 150, "description": "The zip attached to that release: plugin.json at its top, or inside one folder." },
-          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "The SHA-256 GitHub shows for that asset. The application installs no other file under this name." },
-          "image": { "type": "string", "pattern": "^(?!/)(?!.*\\.\\.)[A-Za-z0-9._/-]+\\.(png|jpg|jpeg|webp)$", "maxLength": 200, "description": "A picture for the list: a path in the same repository at the same tag." }
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(\\.[a-z0-9-]+)+$",
+            "maxLength": 100,
+            "description": "As in the plugin's plugin.json."
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "description": "As people see it in the list."
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200,
+            "description": "One sentence: what it does."
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 1500,
+            "description": "More, in plain text, shown when the plugin is opened in the list."
+          },
+          "kind": {
+            "enum": [
+              "pack",
+              "service",
+              "runtime"
+            ],
+            "description": "As in its plugin.json."
+          },
+          "api": {
+            "enum": [
+              "1"
+            ],
+            "description": "The plugin API it is written for, as in its plugin.json. The application offers only plugins whose API it speaks; a new API is added here when the application has it."
+          },
+          "version": {
+            "type": "string",
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+([-+][0-9A-Za-z.-]+)?$",
+            "description": "As in its plugin.json."
+          },
+          "permissions": {
+            "type": "array",
+            "uniqueItems": true,
+            "maxItems": 40,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9.:-]*$",
+              "maxLength": 120
+            },
+            "description": "What it asks for, as in its plugin.json - shown before it is installed."
+          },
+          "systems": {
+            "type": "array",
+            "uniqueItems": true,
+            "maxItems": 3,
+            "items": {
+              "enum": [
+                "windows",
+                "macos",
+                "linux"
+              ]
+            },
+            "description": "The systems it runs on, as in its plugin.json. Left out: all of them."
+          },
+          "licence": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9.+ ()-]+$",
+            "maxLength": 80,
+            "description": "Of the plugin's own files, as an SPDX expression where one exists."
+          },
+          "repo": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$",
+            "description": "The GitHub repository it is released from, owner/name."
+          },
+          "tag": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._/+-]+$",
+            "maxLength": 100,
+            "description": "The release's tag. The release is downloaded from https://github.com/{repo}/releases/download/{tag}/{asset}."
+          },
+          "asset": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._+-]+\\.zip$",
+            "maxLength": 150,
+            "description": "The zip attached to that release: plugin.json at its top, or inside one folder."
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "The SHA-256 GitHub shows for that asset. The application installs no other file under this name."
+          },
+          "image": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*\\.\\.)[A-Za-z0-9._/-]+\\.(png|jpg|jpeg|webp)$",
+            "maxLength": 200,
+            "description": "A picture for the list: a path in the same repository at the same tag."
+          },
+          "bytes": {
+            "type": "number",
+            "minimum": 0,
+            "description": "how much it downloads for its models, all it needs"
+          },
+          "licences": {
+            "type": "array",
+            "maxItems": 12,
+            "description": "the licences of the models it downloads, shown before it is installed",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "url"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "maxLength": 60
+                },
+                "name": {
+                  "type": "string",
+                  "maxLength": 120
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https://"
+                },
+                "commercial": {
+                  "type": "boolean"
+                },
+                "models": {
+                  "type": "array",
+                  "maxItems": 40,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "title",
+                      "page"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "title": {
+                        "type": "string",
+                        "maxLength": 120
+                      },
+                      "page": {
+                        "type": "string",
+                        "pattern": "^https://"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
