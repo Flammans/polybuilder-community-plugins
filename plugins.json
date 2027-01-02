@@ -5,25 +5,345 @@
     {
       "id": "com.polybuilder.prompt-writer",
       "name": "Prompt writer",
-      "summary": "Recommended for all drawing models. Turns your words, in any language, into the prompt the model needs, with PolyBuilder 1's language model. It runs in Ollama: one download of 6.6 GB.",
+      "summary": "Recommended for all drawing models. Turns your words, in any language, into the prompt the model needs, and finds what lies on a picture to take it apart. Runs in Ollama: one download of 6.6 GB.",
       "kind": "service",
       "api": "1",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "permissions": [
         "gpu",
         "job-files"
       ],
       "licence": "Proprietary",
       "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.prompt-writer-1.0.1",
-      "asset": "com.polybuilder.prompt-writer-1.0.1.zip",
-      "sha256": "52c3041cf281ad53b48c8032f01d595a61e92fd4ec507e99292b2f5b6ca2513d",
+      "tag": "com.polybuilder.prompt-writer-1.1.0",
+      "asset": "com.polybuilder.prompt-writer-1.1.0.zip",
+      "sha256": "a533c9a2d71aef46429dfc86efcaea12fa18a1fd683522fe35d221c86f28ae2c",
       "systems": [
         "windows",
         "macos",
         "linux"
       ],
       "image": "images/com.polybuilder.prompt-writer.png"
+    },
+    {
+      "id": "com.polybuilder.anima-pencil-xl",
+      "name": "Anima Pencil-XL",
+      "summary": "Draws in bright hand-drawn anime with Anima Pencil-XL, and draws a painted part again. The download is 6.9 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.anima-pencil-xl-1.0.0",
+      "asset": "com.polybuilder.anima-pencil-xl-1.0.0.zip",
+      "sha256": "24a4d826722f6ba9425573dea59b2cb714740c9245f2ad7a0fe0b8c71df9cb95",
+      "licences": [
+        {
+          "id": "faipl-1.0-sd",
+          "name": "Fair AI Public License 1.0-SD",
+          "url": "https://freedevproject.org/faipl-1.0-sd/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Anima Pencil-XL v5",
+              "page": "https://huggingface.co/bluepen5805/anima_pencil-XL"
+            }
+          ]
+        }
+      ],
+      "bytes": 6938041144,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.anima-pencil-xl.png"
+    },
+    {
+      "id": "com.polybuilder.blip-3d",
+      "name": "BLIP-3D",
+      "summary": "A model from one picture: it reads what the picture shows before it builds it. Not for commercial use. No texture. The download is 21.1 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.blip-3d-1.0.0",
+      "asset": "com.polybuilder.blip-3d-1.0.0.zip",
+      "sha256": "0082997d537e2557123679b3e9bd8d8a636af53904bc920de46ccdfb90dcbdb7",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Qwen3-VL 2B Instruct",
+              "page": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct"
+            },
+            {
+              "title": "Qwen3-VL tokenizer",
+              "page": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct"
+            }
+          ]
+        },
+        {
+          "id": "cc-by-nc-4.0",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "commercial": false,
+          "models": [
+            {
+              "title": "BLIP-3D rough shape",
+              "page": "https://huggingface.co/weikaih/BLIP-3D"
+            },
+            {
+              "title": "BLIP-3D shape",
+              "page": "https://huggingface.co/weikaih/BLIP-3D"
+            },
+            {
+              "title": "BLIP-3D fine shape",
+              "page": "https://huggingface.co/weikaih/BLIP-3D"
+            }
+          ]
+        },
+        {
+          "id": "dinov3",
+          "name": "DINOv3 License",
+          "url": "https://ai.meta.com/resources/models-and-libraries/dinov3-license/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv3 ViT-L with NAF",
+              "page": "https://huggingface.co/Comfy-Org/Pixal3D"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "TRELLIS.2 shape VAE",
+              "page": "https://huggingface.co/Comfy-Org/TRELLIS.2"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 21080339453,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.blip-3d.png"
+    },
+    {
+      "id": "com.polybuilder.chroma1-hd",
+      "name": "Chroma1-HD",
+      "summary": "Draws a picture from words with Chroma1-HD, in any style and with nothing held back, and draws a painted part again. The download is 14.7 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.chroma1-hd-1.0.0",
+      "asset": "com.polybuilder.chroma1-hd-1.0.0.zip",
+      "sha256": "899d9c6eb8f3b9b89addb38cf0c1d233ce76a7a986c5ae0c1ed94a74e2cbaf26",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Chroma1-HD (fp8)",
+              "page": "https://huggingface.co/Comfy-Org/Chroma1-HD_repackaged"
+            },
+            {
+              "title": "T5-XXL (fp8)",
+              "page": "https://huggingface.co/comfyanonymous/flux_text_encoders"
+            },
+            {
+              "title": "FLUX.1 VAE",
+              "page": "https://huggingface.co/Comfy-Org/z_image_turbo"
+            }
+          ]
+        }
+      ],
+      "bytes": 14686032392,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.chroma1-hd.png"
+    },
+    {
+      "id": "com.polybuilder.direct3d-s2",
+      "name": "Direct3D-S2",
+      "summary": "A model from one picture: fine surface detail on a closed shape, no texture. The download is 4.5 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.direct3d-s2-1.0.0",
+      "asset": "com.polybuilder.direct3d-s2-1.0.0.zip",
+      "sha256": "fc1ad8e499f41a822234070a49a1637156093770b80d44321f020d832d1f0218",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv2 ViT-L/14 with registers",
+              "page": "https://huggingface.co/facebook/dinov2-with-registers-large"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Direct3D-S2 v1.1 dense stage",
+              "page": "https://huggingface.co/wushuang98/Direct3D-S2"
+            },
+            {
+              "title": "Direct3D-S2 v1.1 sparse stage (512)",
+              "page": "https://huggingface.co/wushuang98/Direct3D-S2"
+            },
+            {
+              "title": "Direct3D-S2 v1.1 voxel refiner (512)",
+              "page": "https://huggingface.co/wushuang98/Direct3D-S2"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 4531889440,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.direct3d-s2.png"
+    },
+    {
+      "id": "com.polybuilder.ernie-image",
+      "name": "ERNIE-Image Turbo",
+      "summary": "Draws a picture from words in eight steps with ERNIE-Image Turbo, good at long descriptions, and draws a painted part again. The download is 24 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.ernie-image-1.0.0",
+      "asset": "com.polybuilder.ernie-image-1.0.0.zip",
+      "sha256": "06e1df21151014759660ab4783775b0dcd5c9654c85b403f81bc6c0fab04da1f",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "ERNIE-Image Turbo",
+              "page": "https://huggingface.co/Comfy-Org/ERNIE-Image"
+            },
+            {
+              "title": "Ministral 3 3B",
+              "page": "https://huggingface.co/Comfy-Org/ERNIE-Image"
+            },
+            {
+              "title": "FLUX.2 VAE",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b"
+            }
+          ]
+        }
+      ],
+      "bytes": 24120874283,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.ernie-image.png"
+    },
+    {
+      "id": "com.polybuilder.flux1-dev",
+      "name": "FLUX.1 [dev]",
+      "summary": "Draws a picture from words with FLUX.1 [dev], for which there are the most LoRAs, and draws a painted part again. Not for commercial use. The download is 17.2 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.flux1-dev-1.0.0",
+      "asset": "com.polybuilder.flux1-dev-1.0.0.zip",
+      "sha256": "c953499eb3e487d279bde1f1b8f49bdab5e6ffda141d541e178038bd12706e6d",
+      "licences": [
+        {
+          "id": "flux1-non-commercial",
+          "name": "FLUX.1 [dev] Non-Commercial License",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev/blob/main/LICENSE.md",
+          "commercial": false,
+          "models": [
+            {
+              "title": "FLUX.1 [dev] (fp8)",
+              "page": "https://huggingface.co/Comfy-Org/flux1-dev"
+            }
+          ]
+        }
+      ],
+      "bytes": 17246524772,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.flux1-dev.png"
     },
     {
       "id": "com.polybuilder.flux2-klein-4b",
@@ -42,11 +362,139 @@
       "tag": "com.polybuilder.flux2-klein-4b-1.2.0",
       "asset": "com.polybuilder.flux2-klein-4b-1.2.0.zip",
       "sha256": "c87b2dc9e8c51e7c895a1367144622a6d077e4f56e21fa5b2a3118c18813dea4",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "FLUX.2 [klein] 4B",
+              "page": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8"
+            },
+            {
+              "title": "Qwen3 4B",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-4b"
+            },
+            {
+              "title": "FLUX.2 VAE",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b"
+            }
+          ]
+        }
+      ],
+      "bytes": 12451817860,
       "systems": [
         "windows",
         "linux"
       ],
       "image": "images/com.polybuilder.flux2-klein-4b.png"
+    },
+    {
+      "id": "com.polybuilder.flux2-klein-9b",
+      "name": "FLUX.2 [klein] 9B",
+      "summary": "Draws a picture from words, changes one by words, draws again what is painted over and shows a thing from three sides, finer than 4B. Not for commercial use. The download is 18.4 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.flux2-klein-9b-1.0.0",
+      "asset": "com.polybuilder.flux2-klein-9b-1.0.0.zip",
+      "sha256": "dcfd50d56793381fa1efe60682d0f5e753d3d793b42e09c3d632a461fa8a4681",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Qwen3 8B (fp8)",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b"
+            },
+            {
+              "title": "FLUX.2 VAE",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b"
+            }
+          ]
+        },
+        {
+          "id": "flux-non-commercial",
+          "name": "FLUX Non-Commercial License",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B/blob/main/LICENSE.md",
+          "commercial": false,
+          "models": [
+            {
+              "title": "FLUX.2 [klein] 9B (fp8)",
+              "page": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-fp8"
+            }
+          ]
+        }
+      ],
+      "bytes": 18434121562,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.flux2-klein-9b.png"
+    },
+    {
+      "id": "com.polybuilder.gem-x",
+      "name": "GEM-X",
+      "summary": "Takes a person's movement out of an ordinary video and puts it on your character. NVIDIA card. Models 7.5 GB, its own Python about 5 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:download.openmmlab.com",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.gem-x-1.0.0",
+      "asset": "com.polybuilder.gem-x-1.0.0.zip",
+      "sha256": "e13c97b0f4d23140948cfa5b261a171e6fc8122dba02059049e246ed79b6b1ea",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "YOLOX HumanArt",
+              "page": "https://download.openmmlab.com/mmpose/v1"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-open-model",
+          "name": "NVIDIA Open Model License",
+          "url": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "GEM-X",
+              "page": "https://huggingface.co/nvidia/GEM-X"
+            }
+          ]
+        }
+      ],
+      "bytes": 7482594037,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.gem-x.png"
     },
     {
       "id": "com.polybuilder.hunyuan3d",
@@ -65,6 +513,33 @@
       "tag": "com.polybuilder.hunyuan3d-1.0.0",
       "asset": "com.polybuilder.hunyuan3d-1.0.0.zip",
       "sha256": "d7649ca44a86deeb5c29c057d95d84c0f79c4c83f7471a9a32507d3180e86086",
+      "licences": [
+        {
+          "id": "hunyuan-community",
+          "name": "Tencent Hunyuan 3D 2.1 Community License (not for the EU, the UK and South Korea)",
+          "url": "https://huggingface.co/tencent/Hunyuan3D-2.1/blob/main/LICENSE",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Hunyuan3D 2.1 Shape (fp16)",
+              "page": "https://huggingface.co/Comfy-Org/hunyuan3D_2.1_repackaged"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 7810416886,
       "systems": [
         "windows",
         "linux"
@@ -88,11 +563,104 @@
       "tag": "com.polybuilder.hunyuan3d-paint-1.0.0",
       "asset": "com.polybuilder.hunyuan3d-paint-1.0.0.zip",
       "sha256": "d26adec820fe86a4cdb6ffb05a671fac74291fe76732dc1db3b8d79aed177f29",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv2 ViT-G/14",
+              "page": "https://huggingface.co/facebook/dinov2-giant"
+            }
+          ]
+        },
+        {
+          "id": "bsd-3",
+          "name": "BSD 3-Clause",
+          "url": "https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Real-ESRGAN x4plus",
+              "page": "https://huggingface.co/Comfy-Org/Real-ESRGAN_repackaged"
+            }
+          ]
+        },
+        {
+          "id": "hunyuan-community",
+          "name": "Tencent Hunyuan 3D 2.1 Community License (not for the EU, the UK and South Korea)",
+          "url": "https://huggingface.co/tencent/Hunyuan3D-2.1/blob/main/LICENSE",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Hunyuan3D 2.1 Paint PBR UNet",
+              "page": "https://huggingface.co/tencent/Hunyuan3D-2.1"
+            },
+            {
+              "title": "Hunyuan3D 2.1 Paint PBR VAE",
+              "page": "https://huggingface.co/tencent/Hunyuan3D-2.1"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 9317337944,
       "systems": [
         "windows",
         "linux"
       ],
       "image": "images/com.polybuilder.hunyuan3d-paint.png"
+    },
+    {
+      "id": "com.polybuilder.illustrious-xl",
+      "name": "Illustrious-XL",
+      "summary": "Draws anime characters from tags with Illustrious-XL, and draws a painted part again. The download is 6.9 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.illustrious-xl-1.0.0",
+      "asset": "com.polybuilder.illustrious-xl-1.0.0.zip",
+      "sha256": "61411856557f9bea72512e18df9c82cb3e77b10765cd7ea64ee564793ecaf37a",
+      "licences": [
+        {
+          "id": "faipl-1.0-sd",
+          "name": "Fair AI Public License 1.0-SD",
+          "url": "https://freedevproject.org/faipl-1.0-sd/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Illustrious-XL v0.1",
+              "page": "https://huggingface.co/OnomaAIResearch/Illustrious-xl-early-release-v0"
+            }
+          ]
+        }
+      ],
+      "bytes": 6938040760,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.illustrious-xl.png"
     },
     {
       "id": "com.polybuilder.kimodo",
@@ -111,6 +679,37 @@
       "tag": "com.polybuilder.kimodo-1.0.0",
       "asset": "com.polybuilder.kimodo-1.0.0.zip",
       "sha256": "697b891fa035b60f02f495f0e055245974a46093e66b1c5ef92c2893d1bab320",
+      "licences": [
+        {
+          "id": "llama3",
+          "name": "Meta Llama 3 Community License",
+          "url": "https://www.llama.com/llama3/license/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Llama 3 8B, the reader of words",
+              "page": "https://huggingface.co/Aero-Ex/KIMODO-Meta3_llm2vec_NF4"
+            },
+            {
+              "title": "Llama 3 words",
+              "page": "https://huggingface.co/Aero-Ex/KIMODO-Meta3_llm2vec_NF4"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-open-model",
+          "name": "NVIDIA Open Model License",
+          "url": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Kimodo SOMA RP v1.2",
+              "page": "https://huggingface.co/nvidia/Kimodo-SOMA-RP-v1.2"
+            }
+          ]
+        }
+      ],
+      "bytes": 5802452098,
       "systems": [
         "windows",
         "linux"
@@ -135,6 +734,33 @@
       "tag": "com.polybuilder.klein-hair-1.1.0",
       "asset": "com.polybuilder.klein-hair-1.1.0.zip",
       "sha256": "93fc3d74b063109dbf103bdc185a609093dc98811545720b26cab63f3dfa1b9e",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "FLUX.2 [klein] 4B Base",
+              "page": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4b-fp8"
+            },
+            {
+              "title": "Qwen3 4B",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-4b"
+            },
+            {
+              "title": "FLUX.2 VAE",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b"
+            },
+            {
+              "title": "PolyBuilder hair LoRA",
+              "page": "https://files.polybuilder.app/loras/pb_hair_stage3.safetensors"
+            }
+          ]
+        }
+      ],
+      "bytes": 12516915580,
       "systems": [
         "windows",
         "linux"
@@ -159,6 +785,33 @@
       "tag": "com.polybuilder.klein-pose-1.1.0",
       "asset": "com.polybuilder.klein-pose-1.1.0.zip",
       "sha256": "99ebdf413f46f2a40f925373fed1a6d62d6bf4d5f8ba041e2e8681aa6fb9065b",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "FLUX.2 [klein] 4B",
+              "page": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8"
+            },
+            {
+              "title": "Qwen3 4B",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-4b"
+            },
+            {
+              "title": "FLUX.2 VAE",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b"
+            },
+            {
+              "title": "PolyBuilder pose LoRA",
+              "page": "https://files.polybuilder.app/loras/pb_pose_stage2.safetensors"
+            }
+          ]
+        }
+      ],
+      "bytes": 12498041612,
       "systems": [
         "windows",
         "linux"
@@ -182,11 +835,92 @@
       "tag": "com.polybuilder.krea-2-1.0.0",
       "asset": "com.polybuilder.krea-2-1.0.0.zip",
       "sha256": "95e5dbcd479750b6e4d9ad3d54654042f862fcacad782e822eab3f7634ae9954",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Qwen3-VL 4B (fp8)",
+              "page": "https://huggingface.co/Comfy-Org/Krea-2"
+            },
+            {
+              "title": "Wan 2.1 VAE",
+              "page": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged"
+            }
+          ]
+        },
+        {
+          "id": "krea2-community",
+          "name": "Krea 2 Community License (commercial use free under USD 1M a year)",
+          "url": "https://huggingface.co/krea/Krea-2-Turbo/blob/main/LICENSE.pdf",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Krea 2 Raw (int8)",
+              "page": "https://huggingface.co/Comfy-Org/Krea-2"
+            },
+            {
+              "title": "Krea 2 Turbo LoRA (rank 64)",
+              "page": "https://huggingface.co/Comfy-Org/Krea-2"
+            }
+          ]
+        }
+      ],
+      "bytes": 19458393560,
       "systems": [
         "windows",
         "linux"
       ],
       "image": "images/com.polybuilder.krea-2.png"
+    },
+    {
+      "id": "com.polybuilder.material-anything",
+      "name": "MaterialAnything",
+      "summary": "Reads roughness and metal off a painted model and lays them on it: metal shines, cloth does not. The download is 4.6 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.material-anything-1.0.0",
+      "asset": "com.polybuilder.material-anything-1.0.0.zip",
+      "sha256": "371233bc108a40f318ccfae2d0a58c4c7db75fe682de9ce321abf36445aa46d6",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "MaterialAnything",
+              "page": "https://huggingface.co/xanderhuang/material_estimator"
+            },
+            {
+              "title": "MaterialAnything VAE",
+              "page": "https://huggingface.co/xanderhuang/material_estimator"
+            },
+            {
+              "title": "MaterialAnything text encoder",
+              "page": "https://huggingface.co/xanderhuang/material_estimator"
+            }
+          ]
+        }
+      ],
+      "bytes": 4575792118,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.material-anything.png"
     },
     {
       "id": "com.polybuilder.miku",
@@ -206,6 +940,61 @@
       "tag": "com.polybuilder.miku-1.0.0",
       "asset": "com.polybuilder.miku-1.0.0.zip",
       "sha256": "264e0dd13316db23d15b23e909eac6b0f4904b7954fb18313fc55626b2355581",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv2 ViT-L/14 with registers",
+              "page": "https://huggingface.co/facebook/dinov2-with-registers-large"
+            },
+            {
+              "title": "FLUX.2 VAE",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b"
+            }
+          ]
+        },
+        {
+          "id": "flux-non-commercial",
+          "name": "FLUX Non-Commercial License",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9B/blob/main/LICENSE.md",
+          "commercial": false,
+          "models": [
+            {
+              "title": "FLUX.2 [klein] base 9B (fp8)",
+              "page": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9b-fp8"
+            },
+            {
+              "title": "MIKU colours (LoRA)",
+              "page": "https://drive.usercontent.google.com/download?id=10-PfKGrnyji2TmQnJ9PtqDzdWAVxcF4Y&export=download&confirm=t"
+            },
+            {
+              "title": "MIKU roughness and metal (LoRA)",
+              "page": "https://drive.usercontent.google.com/download?id=1W57XoR88SyCOPZPzZ6mE15Sa0tmrf7kT&export=download&confirm=t"
+            },
+            {
+              "title": "MIKU reference projection",
+              "page": "https://drive.usercontent.google.com/download?id=1PyxNkPt9mUx5STmlnQn41sQxd17PZQqK&export=download&confirm=t"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 13885598245,
       "systems": [
         "windows",
         "linux"
@@ -213,12 +1002,50 @@
       "image": "images/com.polybuilder.miku.png"
     },
     {
-      "id": "com.polybuilder.picture-tools",
-      "name": "Picture tools",
-      "summary": "Takes the background off with the model you choose, makes a small picture large and sharp, and finds a part of a picture by its name.",
+      "id": "com.polybuilder.nedo-cloth",
+      "name": "Moving cloth (NeDO)",
+      "summary": "A skirt, a cape or a coat moves as real cloth over a motion of your character. NVIDIA card. Not for commercial use. Its own Python is about 6 GB.",
       "kind": "service",
       "api": "1",
-      "version": "1.1.1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:raw.githubusercontent.com"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.nedo-cloth-1.0.0",
+      "asset": "com.polybuilder.nedo-cloth-1.0.0.zip",
+      "sha256": "c50b05d7c55805f09130aa27505e088f4ebb005b7890a90963a43d873951c0e2",
+      "licences": [
+        {
+          "id": "nedo-research",
+          "name": "NeDO weights: non-commercial research only",
+          "url": "https://github.com/zhojyu/nedo/issues/3",
+          "commercial": false,
+          "models": [
+            {
+              "title": "NeDO (2026-12-05)",
+              "page": "https://raw.githubusercontent.com/zhojyu/nedo"
+            }
+          ]
+        }
+      ],
+      "bytes": 462235,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.nedo-cloth.png"
+    },
+    {
+      "id": "com.polybuilder.partcrafter",
+      "name": "PartCrafter",
+      "summary": "A thing from one picture as a model of separate parts: props and machines, not characters. NVIDIA card. Model 4 GB, its own Python about 5 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
       "permissions": [
         "gpu",
         "job-files",
@@ -226,9 +1053,118 @@
       ],
       "licence": "Proprietary",
       "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.picture-tools-1.1.1",
-      "asset": "com.polybuilder.picture-tools-1.1.1.zip",
-      "sha256": "b7e5267df550b2a277f1b1cfce976e081fa3b3783a76a22a2be17a4790dc3cbf",
+      "tag": "com.polybuilder.partcrafter-1.0.0",
+      "asset": "com.polybuilder.partcrafter-1.0.0.zip",
+      "sha256": "0483d16e98bf8d6989d3258836e9a4e08fc6dd83fb719ec9fb0118c438d4df5c",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv2 (PartCrafter)",
+              "page": "https://huggingface.co/wgsxm/PartCrafter"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "PartCrafter",
+              "page": "https://huggingface.co/wgsxm/PartCrafter"
+            },
+            {
+              "title": "PartCrafter decoder",
+              "page": "https://huggingface.co/wgsxm/PartCrafter"
+            }
+          ]
+        }
+      ],
+      "bytes": 3973445506,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.partcrafter.png"
+    },
+    {
+      "id": "com.polybuilder.picture-tools",
+      "name": "Picture tools",
+      "summary": "Takes the background off with the model you choose, makes a small picture large and sharp, and finds a part of a picture by its name.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.1.2",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.picture-tools-1.1.2",
+      "asset": "com.polybuilder.picture-tools-1.1.2.zip",
+      "sha256": "9f266985d0e4f7d19d2930aa5f2f74f42bf5bef449cc1651792217ee090f960f",
+      "licences": [
+        {
+          "id": "bsd-3",
+          "name": "BSD 3-Clause License",
+          "url": "https://opensource.org/license/bsd-3-clause",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Real-ESRGAN x4",
+              "page": "https://huggingface.co/Comfy-Org/Real-ESRGAN_repackaged"
+            }
+          ]
+        },
+        {
+          "id": "cc-by-nc-4.0",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "commercial": false,
+          "models": [
+            {
+              "title": "RMBG 2.0",
+              "page": "https://huggingface.co/1038lab/RMBG-2.0"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            },
+            {
+              "title": "Lucida",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        },
+        {
+          "id": "sam3",
+          "name": "SAM License (Meta)",
+          "url": "https://huggingface.co/Comfy-Org/sam3.1/blob/7bb8374780a725b4353ed31f3a9395c9742b5621/LICENSE",
+          "commercial": true,
+          "models": [
+            {
+              "title": "SAM 3.1",
+              "page": "https://huggingface.co/Comfy-Org/sam3.1"
+            }
+          ]
+        }
+      ],
+      "bytes": 2256878280,
       "systems": [
         "windows",
         "linux"
@@ -252,11 +1188,92 @@
       "tag": "com.polybuilder.pixal3d-1.0.1",
       "asset": "com.polybuilder.pixal3d-1.0.1.zip",
       "sha256": "314d5312dfd33eaf2171e1bdd9b4986d2cb4205d882b1128346551419efdbc1b",
+      "licences": [
+        {
+          "id": "dinov3",
+          "name": "DINOv3 License",
+          "url": "https://ai.meta.com/resources/models-and-libraries/dinov3-license/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv3 + NAF",
+              "page": "https://huggingface.co/Comfy-Org/Pixal3D"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Pixal3D",
+              "page": "https://huggingface.co/Comfy-Org/Pixal3D"
+            },
+            {
+              "title": "Pixal3D, several views",
+              "page": "https://huggingface.co/Comfy-Org/Pixal3D"
+            },
+            {
+              "title": "MoGe-2, the camera of a picture",
+              "page": "https://huggingface.co/Comfy-Org/MoGe"
+            },
+            {
+              "title": "TRELLIS.2 shape VAE",
+              "page": "https://huggingface.co/Comfy-Org/TRELLIS.2"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 14586503368,
       "systems": [
         "windows",
         "linux"
       ],
       "image": "images/com.polybuilder.pixal3d.png"
+    },
+    {
+      "id": "com.polybuilder.pony-v6",
+      "name": "Pony Diffusion V6 XL",
+      "summary": "Draws characters and creatures from tags with Pony Diffusion V6 XL, and draws a painted part again. The download is 6.9 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.pony-v6-1.0.0",
+      "asset": "com.polybuilder.pony-v6-1.0.0.zip",
+      "sha256": "2402df20588f92552408b0092a7e7b14fd87160d92b5e11d00f73d97e75d0bd9",
+      "licences": [
+        {
+          "id": "openrail-m",
+          "name": "CreativeML Open RAIL-M",
+          "url": "https://huggingface.co/spaces/CompVis/stable-diffusion-license",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Pony Diffusion V6 XL",
+              "page": "https://huggingface.co/AstraliteHeart/pony-diffusion-v6"
+            }
+          ]
+        }
+      ],
+      "bytes": 6938041050,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.pony-v6.png"
     },
     {
       "id": "com.polybuilder.refine-detailgen3d",
@@ -275,6 +1292,41 @@
       "tag": "com.polybuilder.refine-detailgen3d-1.0.1",
       "asset": "com.polybuilder.refine-detailgen3d-1.0.1.zip",
       "sha256": "148fdeafb221e60836c0efdf515a2c3894a3cdc5ec0c9877ab20345f34e434be",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv2 ViT-L/14",
+              "page": "https://huggingface.co/VAST-AI/TripoSG"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DetailGen3D",
+              "page": "https://huggingface.co/VAST-AI/DetailGen3D"
+            },
+            {
+              "title": "DetailGen3D, its decoder",
+              "page": "https://huggingface.co/VAST-AI/DetailGen3D"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 4106975872,
       "systems": [
         "windows",
         "linux"
@@ -299,6 +1351,57 @@
       "tag": "com.polybuilder.refine-direct3d-v3-1.0.1",
       "asset": "com.polybuilder.refine-direct3d-v3-1.0.1.zip",
       "sha256": "e7366e77f2aa6a45e724b797958fb1bf4c6362e88bd6cc9576cff098ce39aeda",
+      "licences": [
+        {
+          "id": "dinov3",
+          "name": "DINOv3 License",
+          "url": "https://ai.meta.com/resources/models-and-libraries/dinov3-license/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv3 ViT-H/16+",
+              "page": "https://huggingface.co/Comfy-Org/Direct3D-v3"
+            }
+          ]
+        },
+        {
+          "id": "gpl-3.0",
+          "name": "GPL-3.0 (ComfyUI)",
+          "url": "https://www.gnu.org/licenses/gpl-3.0.html",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Direct3D-V3 for ComfyUI",
+              "page": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Direct3D-V3 1.1, stage 512",
+              "page": "https://huggingface.co/Comfy-Org/Direct3D-v3"
+            },
+            {
+              "title": "Direct3D-V3 1.1, stage 1024",
+              "page": "https://huggingface.co/Comfy-Org/Direct3D-v3"
+            },
+            {
+              "title": "Direct3D-V3 1.1, stage 1536",
+              "page": "https://huggingface.co/Comfy-Org/Direct3D-v3"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 6871497987,
       "systems": [
         "windows",
         "linux"
@@ -322,6 +1425,57 @@
       "tag": "com.polybuilder.refine-hi3d-1.0.1",
       "asset": "com.polybuilder.refine-hi3d-1.0.1.zip",
       "sha256": "6620eb1e0238f0d086a905f375a3c0337d1da03c58fceb1f7567324ef3f7b918",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv2 ViT-L/14",
+              "page": "https://huggingface.co/VAST-AI/TripoSG"
+            }
+          ]
+        },
+        {
+          "id": "hi3d-1.0",
+          "name": "Hi3D Open License 1.0 (Powered by Hi3D 1.0)",
+          "url": "https://huggingface.co/hi3d-official/Hi3Dv1.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Hi3D 1.0, stage 512",
+              "page": "https://huggingface.co/hi3d-official/Hi3Dv1.0"
+            },
+            {
+              "title": "Hi3D 1.0, stage 1024",
+              "page": "https://huggingface.co/hi3d-official/Hi3Dv1.0"
+            },
+            {
+              "title": "Hi3D 1.0, its decoder",
+              "page": "https://huggingface.co/hi3d-official/Hi3Dv1.0"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "CLIP ViT-L/14",
+              "page": "https://huggingface.co/openai/clip-vit-large-patch14"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 11100525336,
       "systems": [
         "windows",
         "linux"
@@ -345,6 +1499,41 @@
       "tag": "com.polybuilder.refine-trellis2-1.0.1",
       "asset": "com.polybuilder.refine-trellis2-1.0.1.zip",
       "sha256": "a78e5942c3ccc94e585c7af88b86f9874f502142d57aae99a923c485bdbbbb59",
+      "licences": [
+        {
+          "id": "dinov3",
+          "name": "DINOv3 License",
+          "url": "https://ai.meta.com/resources/models-and-libraries/dinov3-license/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv3 + NAF",
+              "page": "https://huggingface.co/Comfy-Org/Pixal3D"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "TRELLIS.2 4B",
+              "page": "https://huggingface.co/Comfy-Org/TRELLIS.2"
+            },
+            {
+              "title": "TRELLIS.2 shape VAE",
+              "page": "https://huggingface.co/Comfy-Org/TRELLIS.2"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 8008579988,
       "systems": [
         "windows",
         "linux"
@@ -357,7 +1546,7 @@
       "summary": "Draws the surface of a model again after its picture, with sharp small parts.",
       "kind": "service",
       "api": "1",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "permissions": [
         "gpu",
         "job-files",
@@ -365,14 +1554,119 @@
       ],
       "licence": "Proprietary",
       "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.refine-ultrashape-1.0.1",
-      "asset": "com.polybuilder.refine-ultrashape-1.0.1.zip",
-      "sha256": "e7af6b1cfdb008ac6d78481798973909e1a2f0f016fbfaadd5af1e3df243a4de",
+      "tag": "com.polybuilder.refine-ultrashape-1.0.2",
+      "asset": "com.polybuilder.refine-ultrashape-1.0.2.zip",
+      "sha256": "d60da926552aafb93337700fe276acf8b9bef553fa72626c47b9128301cf8d13",
+      "licences": [
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        },
+        {
+          "id": "ultrashape",
+          "name": "Tencent Hunyuan 3D Community License (not for the EU, the UK and South Korea)",
+          "url": "https://github.com/PKU-YuanGroup/UltraShape-1.0/blob/main/LICENSE",
+          "commercial": true,
+          "models": [
+            {
+              "title": "UltraShape 1.0",
+              "page": "https://huggingface.co/infinith/UltraShape"
+            }
+          ]
+        }
+      ],
+      "bytes": 7810704850,
       "systems": [
         "windows",
         "linux"
       ],
       "image": "images/com.polybuilder.refine-ultrashape.png"
+    },
+    {
+      "id": "com.polybuilder.sam-3d",
+      "name": "SAM 3D Objects",
+      "summary": "A model from a photo, things partly hidden too: it fills in what the picture does not show. No texture. The download is 14.4 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.sam-3d-1.0.0",
+      "asset": "com.polybuilder.sam-3d-1.0.0.zip",
+      "sha256": "ae742cc06f37ae51b26d5ea021380a2a5fe33ced81c5d467001779e14ae01b50",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv2 ViT-L/14 with registers",
+              "page": "https://huggingface.co/facebook/dinov2-with-registers-large"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "MoGe-2 ViT-L",
+              "page": "https://huggingface.co/Comfy-Org/MoGe"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        },
+        {
+          "id": "sam",
+          "name": "SAM License (Meta)",
+          "url": "https://huggingface.co/facebook/sam-3d-objects/blob/main/LICENSE",
+          "commercial": true,
+          "models": [
+            {
+              "title": "SAM 3D Objects structure generator",
+              "page": "https://huggingface.co/facebook/sam-3d-objects"
+            },
+            {
+              "title": "SAM 3D Objects latent generator",
+              "page": "https://huggingface.co/facebook/sam-3d-objects"
+            },
+            {
+              "title": "SAM 3D Objects structure decoder",
+              "page": "https://huggingface.co/facebook/sam-3d-objects"
+            },
+            {
+              "title": "SAM 3D Objects mesh decoder",
+              "page": "https://huggingface.co/facebook/sam-3d-objects"
+            }
+          ]
+        }
+      ],
+      "bytes": 14431883648,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.sam-3d.png"
     },
     {
       "id": "com.polybuilder.skintokens",
@@ -391,11 +1685,188 @@
       "tag": "com.polybuilder.skintokens-1.0.0",
       "asset": "com.polybuilder.skintokens-1.0.0.zip",
       "sha256": "03b3fe9123d415edc0fb16cddc430b227328bd941c5a8353afdbb97b93265e1b",
+      "licences": [
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://github.com/VAST-AI-Research/SkinTokens/blob/main/LICENSE",
+          "commercial": true,
+          "models": [
+            {
+              "title": "SkinTokens",
+              "page": "https://huggingface.co/VAST-AI/SkinTokens"
+            },
+            {
+              "title": "SkinTokens weights VAE",
+              "page": "https://huggingface.co/VAST-AI/SkinTokens"
+            }
+          ]
+        }
+      ],
+      "bytes": 1618915724,
       "systems": [
         "windows",
         "linux"
       ],
       "image": "images/com.polybuilder.skintokens.png"
+    },
+    {
+      "id": "com.polybuilder.spar3d",
+      "name": "SPAR3D",
+      "summary": "A model from one picture, quickly: it draws points first, so the far side comes out better. Powered by Stability AI. The download is 7.8 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.spar3d-1.0.0",
+      "asset": "com.polybuilder.spar3d-1.0.0.zip",
+      "sha256": "e3cb9785f0f62b7dfd21c1c790237f73e4ad856372cd4ec8bac14e97f7070c5c",
+      "licences": [
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        },
+        {
+          "id": "stability-community",
+          "name": "Stability AI Community License (commercial use free under USD 1M a year)",
+          "url": "https://stability.ai/community-license-agreement",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Stable Point Aware 3D (SPAR3D)",
+              "page": "https://huggingface.co/stabilityai/stable-point-aware-3d"
+            }
+          ]
+        }
+      ],
+      "bytes": 7771423036,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.spar3d.png"
+    },
+    {
+      "id": "com.polybuilder.stable-fast-3d",
+      "name": "Stable Fast 3D",
+      "summary": "A model from one picture in seconds: a simple shape for drafts and background things. Powered by Stability AI. The download is 4.5 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.stable-fast-3d-1.0.0",
+      "asset": "com.polybuilder.stable-fast-3d-1.0.0.zip",
+      "sha256": "802c556e060bc7edeebf7a2378c7965d981258975347a37a2d219a160d7f9d9f",
+      "licences": [
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        },
+        {
+          "id": "stability-community",
+          "name": "Stability AI Community License (commercial use free under USD 1M a year)",
+          "url": "https://stability.ai/community-license-agreement",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Stable Fast 3D (SF3D)",
+              "page": "https://huggingface.co/stabilityai/stable-fast-3d"
+            }
+          ]
+        }
+      ],
+      "bytes": 4468763488,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.stable-fast-3d.png"
+    },
+    {
+      "id": "com.polybuilder.step1x-3d",
+      "name": "Step1X-3D",
+      "summary": "A model from one picture: a closed shape with clear edges, no texture. The download is 7.7 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.step1x-3d-1.0.0",
+      "asset": "com.polybuilder.step1x-3d-1.0.0.zip",
+      "sha256": "17a285635981c267df2c6fdd53745d08a380d66527af27777aaf9c162308ca5e",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Step1X-3D Geometry 1.3B (fp32)",
+              "page": "https://huggingface.co/stepfun-ai/Step1X-3D"
+            },
+            {
+              "title": "Step1X-3D shape VAE",
+              "page": "https://huggingface.co/stepfun-ai/Step1X-3D"
+            },
+            {
+              "title": "DINOv2 ViT-L/14 with registers",
+              "page": "https://huggingface.co/stepfun-ai/Step1X-3D"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 7693663280,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.step1x-3d.png"
     },
     {
       "id": "com.polybuilder.supratex",
@@ -414,6 +1885,65 @@
       "tag": "com.polybuilder.supratex-1.0.1",
       "asset": "com.polybuilder.supratex-1.0.1.zip",
       "sha256": "85752f15dd59ac6162414fb1c35a7a3be7533a39c57774e2aaad15ef5bf28e10",
+      "licences": [
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "SUPRA-Tex 3D completion",
+              "page": "https://huggingface.co/supra3d/supra-tex"
+            },
+            {
+              "title": "MoGe-2 ViT-L",
+              "page": "https://huggingface.co/Comfy-Org/MoGe"
+            },
+            {
+              "title": "TRELLIS.2 shape encoder",
+              "page": "https://huggingface.co/microsoft/TRELLIS.2-4B"
+            },
+            {
+              "title": "TRELLIS.2 texture encoder",
+              "page": "https://huggingface.co/microsoft/TRELLIS.2-4B"
+            },
+            {
+              "title": "TRELLIS.2 texture VAE",
+              "page": "https://huggingface.co/Comfy-Org/TRELLIS.2"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        },
+        {
+          "id": "qwen-research",
+          "name": "Qwen Research License Agreement",
+          "url": "https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE",
+          "commercial": false,
+          "models": [
+            {
+              "title": "SUPRA-Tex PBR Material Adapter",
+              "page": "https://huggingface.co/supra3d/supra-tex"
+            },
+            {
+              "title": "Qwen-Image 2.1 (int8)",
+              "page": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1"
+            },
+            {
+              "title": "Qwen3-VL 8B (w4a8)",
+              "page": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1"
+            },
+            {
+              "title": "Qwen-Image 2.1 RGBA VAE",
+              "page": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1"
+            }
+          ]
+        }
+      ],
+      "bytes": 26230893192,
       "systems": [
         "windows",
         "linux"
@@ -426,7 +1956,7 @@
       "summary": "A detailed 3D model from one picture, with PolyBuilder's clean-up - and its colours painted onto a model's own UVs.",
       "kind": "service",
       "api": "1",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "permissions": [
         "gpu",
         "job-files",
@@ -434,14 +1964,115 @@
       ],
       "licence": "Proprietary",
       "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.trellis2-1.3.0",
-      "asset": "com.polybuilder.trellis2-1.3.0.zip",
-      "sha256": "cd6ea6265dd5a718b4e564b1574a69ad21fd72fb6e5dc0c38eff7641245a107e",
+      "tag": "com.polybuilder.trellis2-1.4.0",
+      "asset": "com.polybuilder.trellis2-1.4.0.zip",
+      "sha256": "a5c280cbe0db32a4543c4eb42d499e68281689fe73535896b7edc4e414a61ccd",
+      "licences": [
+        {
+          "id": "dinov3",
+          "name": "DINOv3 License",
+          "url": "https://ai.meta.com/resources/models-and-libraries/dinov3-license/",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv3 + NAF",
+              "page": "https://huggingface.co/Comfy-Org/Pixal3D"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "TRELLIS.2 4B",
+              "page": "https://huggingface.co/Comfy-Org/TRELLIS.2"
+            },
+            {
+              "title": "TRELLIS.2 shape VAE",
+              "page": "https://huggingface.co/Comfy-Org/TRELLIS.2"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            },
+            {
+              "title": "TRELLIS.2 shape encoder",
+              "page": "https://huggingface.co/microsoft/TRELLIS.2-4B"
+            },
+            {
+              "title": "TRELLIS.2 texture VAE",
+              "page": "https://huggingface.co/Comfy-Org/TRELLIS.2"
+            }
+          ]
+        }
+      ],
+      "bytes": 9665838560,
       "systems": [
         "windows",
         "linux"
       ],
       "image": "images/com.polybuilder.trellis2.png"
+    },
+    {
+      "id": "com.polybuilder.triposg",
+      "name": "TripoSG",
+      "summary": "A model from one picture: a smooth closed shape that follows it closely, no texture. The download is 8.4 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.triposg-1.0.0",
+      "asset": "com.polybuilder.triposg-1.0.0.zip",
+      "sha256": "84133eb68ec42760b27d426abff0af3e284b06b8b2fe56e1a84dcea15bb4b358",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv2 ViT-L/14",
+              "page": "https://huggingface.co/VAST-AI/TripoSG"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT License",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "TripoSG 1.5B (fp32)",
+              "page": "https://huggingface.co/VAST-AI/TripoSG"
+            },
+            {
+              "title": "TripoSG VAE",
+              "page": "https://huggingface.co/VAST-AI/TripoSG"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 8390962056,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.triposg.png"
     },
     {
       "id": "com.polybuilder.ultratex",
@@ -461,6 +2092,53 @@
       "tag": "com.polybuilder.ultratex-1.0.0",
       "asset": "com.polybuilder.ultratex-1.0.0.zip",
       "sha256": "7947472df6d00bf72304811488017980e4545e92096f7bcf208454039932d836",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "FLUX.2 VAE",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-9b"
+            }
+          ]
+        },
+        {
+          "id": "flux-non-commercial",
+          "name": "FLUX Non-Commercial License",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9B/blob/main/LICENSE.md",
+          "commercial": false,
+          "models": [
+            {
+              "title": "FLUX.2 [klein] base 9B (fp8)",
+              "page": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9b-fp8"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "UltraTex LoRA for FLUX.2 [klein] base 9B (albedo)",
+              "page": "https://www.modelscope.ai/models/Yibo-Zhang/UltraTex"
+            },
+            {
+              "title": "UltraTex foreground-aware FLUX.2 VAE decoder",
+              "page": "https://www.modelscope.ai/models/Yibo-Zhang/UltraTex"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 10925397876,
       "systems": [
         "windows",
         "linux"
@@ -473,7 +2151,7 @@
       "summary": "Paints the base colour of a model from a picture, in two looks without seams, with FLUX.1 [dev]. Not for commercial use. 18.5 GB.",
       "kind": "service",
       "api": "1",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "permissions": [
         "gpu",
         "job-files",
@@ -482,14 +2160,111 @@
       ],
       "licence": "Proprietary",
       "repo": "Flammans/polybuilder-plugins",
-      "tag": "com.polybuilder.ultratex-flux1-1.0.0",
-      "asset": "com.polybuilder.ultratex-flux1-1.0.0.zip",
-      "sha256": "c1a7d6c4acb060ecafd0e4b762c0ac3809a2806a76eb1e07e35391d68724596f",
+      "tag": "com.polybuilder.ultratex-flux1-1.0.1",
+      "asset": "com.polybuilder.ultratex-flux1-1.0.1.zip",
+      "sha256": "bf28832b1485ca3998234439ff7206f758f12c948e0f2084fc79cc8a6ab688db",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Z-Image VAE (ae)",
+              "page": "https://huggingface.co/Comfy-Org/z_image_turbo"
+            }
+          ]
+        },
+        {
+          "id": "flux1-non-commercial",
+          "name": "FLUX.1 [dev] Non-Commercial License",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev/blob/main/LICENSE.md",
+          "commercial": false,
+          "models": [
+            {
+              "title": "FLUX.1 [dev] (fp8)",
+              "page": "https://huggingface.co/Comfy-Org/flux1-dev"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "UltraTex LoRA for FLUX.1 [dev] (albedo)",
+              "page": "https://www.modelscope.ai/models/Yibo-Zhang/UltraTex"
+            },
+            {
+              "title": "UltraTex foreground-aware FLUX.1 VAE decoder",
+              "page": "https://www.modelscope.ai/models/Yibo-Zhang/UltraTex"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 18463618101,
       "systems": [
         "windows",
         "linux"
       ],
       "image": "images/com.polybuilder.ultratex-flux1.png"
+    },
+    {
+      "id": "com.polybuilder.unimate",
+      "name": "UniMate",
+      "summary": "Moves any rigged character from your words: animals, birds, dragons and people. Not for commercial use. The download is 2.2 GB.",
+      "kind": "service",
+      "api": "1",
+      "version": "1.0.0",
+      "permissions": [
+        "gpu",
+        "job-files",
+        "download:huggingface.co"
+      ],
+      "licence": "Proprietary",
+      "repo": "Flammans/polybuilder-plugins",
+      "tag": "com.polybuilder.unimate-1.0.0",
+      "asset": "com.polybuilder.unimate-1.0.0.zip",
+      "sha256": "d8fb9c49adf38829f53f6f2fe19ef41cc1be157f6555b6c0b267a96fe7621813",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Flan-T5 base",
+              "page": "https://huggingface.co/google/flan-t5-base"
+            }
+          ]
+        },
+        {
+          "id": "cc-by-nc-4.0",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "commercial": false,
+          "models": [
+            {
+              "title": "UniMate",
+              "page": "https://huggingface.co/Linzhan/UniMate"
+            }
+          ]
+        }
+      ],
+      "bytes": 2176181101,
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "image": "images/com.polybuilder.unimate.png"
     },
     {
       "id": "com.polybuilder.vecshape",
@@ -508,6 +2283,41 @@
       "tag": "com.polybuilder.vecshape-1.0.1",
       "asset": "com.polybuilder.vecshape-1.0.1.zip",
       "sha256": "500a0dd42fe05c0526d0e8f4dd0f6adea4c58720a2f5527a6e4369c3723d92e5",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "DINOv2 ViT-L/14",
+              "page": "https://huggingface.co/VAST-AI/TripoSG"
+            }
+          ]
+        },
+        {
+          "id": "mit",
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit",
+          "commercial": true,
+          "models": [
+            {
+              "title": "VecShape",
+              "page": "https://huggingface.co/jmcgomes/VecShape-fp16"
+            },
+            {
+              "title": "VecShape, its decoder",
+              "page": "https://huggingface.co/jmcgomes/VecShape-fp16"
+            },
+            {
+              "title": "BiRefNet",
+              "page": "https://huggingface.co/Comfy-Org/BiRefNet"
+            }
+          ]
+        }
+      ],
+      "bytes": 10381260558,
       "systems": [
         "windows",
         "linux"
@@ -531,6 +2341,29 @@
       "tag": "com.polybuilder.z-image-turbo-1.1.0",
       "asset": "com.polybuilder.z-image-turbo-1.1.0.zip",
       "sha256": "d314c25ddde72039b801d11e3cb5344e28ad08f7233e960acc9dbe5d152fa0a9",
+      "licences": [
+        {
+          "id": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "commercial": true,
+          "models": [
+            {
+              "title": "Z-Image Turbo",
+              "page": "https://huggingface.co/Comfy-Org/z_image_turbo"
+            },
+            {
+              "title": "Qwen3 4B",
+              "page": "https://huggingface.co/Comfy-Org/vae-text-encorder-for-flux-klein-4b"
+            },
+            {
+              "title": "Z-Image VAE",
+              "page": "https://huggingface.co/Comfy-Org/z_image_turbo"
+            }
+          ]
+        }
+      ],
+      "bytes": 14581287732,
       "systems": [
         "windows",
         "linux"
